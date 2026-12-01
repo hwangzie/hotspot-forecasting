@@ -1,17 +1,17 @@
 {
   "n_lstm_layers": 1,
   "lstm_units": [
-    192
+    32
   ],
   "dropout_rates": [
-    0.2
+    0.1
   ],
   "batch_norm": [
     false
   ],
   "l2_reg": 1e-05,
-  "add_dense_layer": false,
-  "dense_units": null,
-  "dense_dropout": null,
+  "add_dense_layer": true,
+  "dense_units": 128,
+  "dense_dropout": 0.1,
   "learning_rate": 0.01
 }
